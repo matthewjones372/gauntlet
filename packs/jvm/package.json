@@ -12,7 +12,7 @@
     "@gauntlet/ir": "workspace:*",
     "@gauntlet/sarif": "workspace:*",
     "effect": "4.0.1",
-    "fast-xml-parser": "5.11.2",
+    "fast-xml-parser": "5.12.1",
     "@gauntlet/syntax": "workspace:*"
   },
   "devDependencies": {
